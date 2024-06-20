@@ -1,5 +1,3 @@
-## Should the function modify the original variables?
-
 During software development, it is common to pass variables to a function as parameters. However, there is an ongoing debate about whether we should modify the original variables themselves. Here are several points to consider in this discussion.
 
 ### 1. Predictability and Readability
